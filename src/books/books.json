@@ -1,0 +1,5 @@
+{
+  "layout": "book.njk",
+  "tags": "books",
+  "permalink": "/reading/{{ page.fileSlug }}/index.html"
+}
